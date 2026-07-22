@@ -226,12 +226,3 @@ Possible future enhancements include:
 - SHAP-based model explainability
 - Live score integration using a cricket API
 
----
-
-## Author
-
-**Saurabh Jain**
-
-M.Sc. Information Technology
-
-Machine Learning & Data Science Enthusiast
