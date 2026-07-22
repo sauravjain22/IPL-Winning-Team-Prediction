@@ -1,4 +1,4 @@
-# 🏏 IPL Winning Team Prediction
+IPL Winning Team Prediction
 
 A machine learning project that predicts the probability of the chasing team winning an IPL match based on the current match situation.
 
